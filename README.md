@@ -1,16 +1,24 @@
-# tinos_elearn
+# E-Learn App UI
 
-A new Flutter project.
+A Flutter e-learning interface with course discovery, authentication screens, and navigation between learning views.
 
-## Getting Started
+## Highlights
 
-This project is a starting point for a Flutter application.
+- Landing and course screens
+- Email and phone sign-in views
+- Search screen and tab navigation
+- Flutter assets and SVG-based interface elements
 
-A few resources to get you started if this is your first Flutter project:
+## Tech stack
 
-- [Lab: Write your first Flutter app](https://flutter.dev/docs/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://flutter.dev/docs/cookbook)
+- Flutter and Dart
 
-For help getting started with Flutter, view our
-[online documentation](https://flutter.dev/docs), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Run locally
+
+1. Install the [Flutter SDK](https://docs.flutter.dev/get-started/install).
+2. Run `flutter pub get` in the project directory.
+3. Run `flutter run` with an emulator or device available.
+
+## Project notes
+
+This is an app UI project; backend services and production authentication are not included.
